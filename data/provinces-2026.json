@@ -1,0 +1,247 @@
+{
+  "year": 2026,
+  "total_provinces": 29,
+  "summary": {
+    "mode_3_1_2": 23,
+    "mode_3_3": 6,
+    "unit_major_plus_school": 7,
+    "unit_school_major_group": 22
+  },
+  "source": "https://partner.duanyangdao.com/29-provinces-matrix.html",
+  "maintainer": "立得领航高考志愿规划师系统 (https://partner.duanyangdao.com/)",
+  "disclaimer": "仅作信息速查参考，最终规则以各省教育考试院当年官方公布为准。",
+  "provinces": [
+    {
+      "province": "北京",
+      "region": "华北",
+      "subject_mode": "3+3",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "6 选 3 任意组合精准匹配，核查组内专业选科与体检限报，按当年省考试院容量上限执行"
+    },
+    {
+      "province": "天津",
+      "region": "华北",
+      "subject_mode": "3+3",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "6 选 3 精准匹配，重点关注院校专业组细分梯度与中外合作学费门槛"
+    },
+    {
+      "province": "河北",
+      "region": "华北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "major",
+      "volunteer_unit": "专业(类)+院校",
+      "verification_focus": "物理/历史分列投档，大容量专业平行志愿排序耗时高，适合用策略模板与留位补齐提效"
+    },
+    {
+      "province": "山西",
+      "region": "华北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "第五批新高考省份，往年旧文理位次参考需换算为物理/历史新口径并复核当年专业组拆并"
+    },
+    {
+      "province": "内蒙古",
+      "region": "华北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "第五批新高考省份，重点核对首选科目与再选科目必选要求及区内外计划变动"
+    },
+    {
+      "province": "辽宁",
+      "region": "东北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "major",
+      "volunteer_unit": "专业(类)+院校",
+      "verification_focus": "物理/历史分列，大容量专业+院校志愿，重点关注单专业体检限报与同分错峰避让"
+    },
+    {
+      "province": "吉林",
+      "region": "东北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，核查院校专业组内全部专业体检要求与单科小分门槛"
+    },
+    {
+      "province": "黑龙江",
+      "region": "东北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，注意省内外高校专业组年度调整与中外合作高学费提醒"
+    },
+    {
+      "province": "上海",
+      "region": "华东",
+      "subject_mode": "3+3",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "6 选 3（总分口径独立），重点核查专业组选科组合及双一流院校同分位次梯度"
+    },
+    {
+      "province": "江苏",
+      "region": "华东",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "省内高校专业组细分极细，须重点核对校区差异、中外合作单科线与体检限报"
+    },
+    {
+      "province": "浙江",
+      "region": "华东",
+      "subject_mode": "3+3",
+      "volunteer_unit_code": "major",
+      "volunteer_unit": "专业(类)+院校",
+      "verification_focus": "7 选 3（含技术科目），大容量专业平行志愿，强依赖快速智能排表、方案对比与防撞车"
+    },
+    {
+      "province": "安徽",
+      "region": "华东",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，考生基数大，注重冲稳保梯度分布与同分热门专业组错峰分流"
+    },
+    {
+      "province": "福建",
+      "region": "华东",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，重点核对专业组内全部专业学费区间（含闽台合作/中外合作项目）"
+    },
+    {
+      "province": "江西",
+      "region": "华东",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，核验高校当年专业组拆并变动及医学、化学类色弱限报条款"
+    },
+    {
+      "province": "山东",
+      "region": "华东",
+      "subject_mode": "3+3",
+      "volunteer_unit_code": "major",
+      "volunteer_unit": "专业(类)+院校",
+      "verification_focus": "6 选 3 大容量专业平行志愿，单师人工排表工作量极重，适合模板复用、留位补齐与双方案对比"
+    },
+    {
+      "province": "河南",
+      "region": "华中",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "第五批新高考超级大省，同分段考生极度密集，强依赖同分错峰防撞车与团队主审把关"
+    },
+    {
+      "province": "湖北",
+      "region": "华中",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "高校资源集中，重点核对部属与省属高校专业组内细分专业体检与外语单科门槛"
+    },
+    {
+      "province": "湖南",
+      "region": "华中",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，重点核查组内冷门专业避雷、单科小分及中外合作项目知情告知"
+    },
+    {
+      "province": "广东",
+      "region": "华南",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "院校专业组数量多且校区分布广（广深珠等），须重点核对办学地点、学费与语言要求"
+    },
+    {
+      "province": "广西",
+      "region": "华南",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，核对当年专项计划、民族班与普通批专业组选科及体检限制"
+    },
+    {
+      "province": "海南",
+      "region": "华南",
+      "subject_mode": "3+3",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "标准分赋分体系，6 选 3 精准匹配，须重点按省考试院当年标准分位次对照核算"
+    },
+    {
+      "province": "重庆",
+      "region": "西南",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "major",
+      "volunteer_unit": "专业(类)+院校",
+      "verification_focus": "物理/历史分列，大容量专业平行志愿，支持按本省容量上限智能排表与图钉锁位精修"
+    },
+    {
+      "province": "四川",
+      "region": "西南",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "第五批新高考大省，考生人数多、竞争激烈，须重点把控专业组选科变动与旺季团队进度"
+    },
+    {
+      "province": "贵州",
+      "region": "西南",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "major",
+      "volunteer_unit": "专业(类)+院校",
+      "verification_focus": "物理/历史分列，专业+院校模式直接指向具体专业，重点核查专业级体检与单科门槛"
+    },
+    {
+      "province": "云南",
+      "region": "西南",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "第五批新高考省份，重点核对物理/历史分列位次换算及院校专业组当年新设调整"
+    },
+    {
+      "province": "陕西",
+      "region": "西北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "第五批新高考省份，高校集中、理工类选科“物化绑定”比例高，需严格校核再选科目"
+    },
+    {
+      "province": "甘肃",
+      "region": "西北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "物理/历史分列，重点核对专业组内全部专业选科要求与高学费合作项目提醒"
+    },
+    {
+      "province": "青海",
+      "region": "西北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "major",
+      "volunteer_unit": "专业(类)+院校",
+      "verification_focus": "第五批新高考省份，实行专业(类)+院校模式，重点核对单专业招生计划与选科匹配"
+    },
+    {
+      "province": "宁夏",
+      "region": "西北",
+      "subject_mode": "3+1+2",
+      "volunteer_unit_code": "group",
+      "volunteer_unit": "院校专业组",
+      "verification_focus": "第五批新高考省份，重点核对首选科目分列位次及区内外院校专业组限报条款"
+    }
+  ]
+}

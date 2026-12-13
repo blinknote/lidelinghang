@@ -1,0 +1,107 @@
+{
+  "year": 2026,
+  "total_items": 14,
+  "source": "https://partner.duanyangdao.com/medical-check-guide.html",
+  "maintainer": "立得领航高考志愿规划师系统 (https://partner.duanyangdao.com/)",
+  "disclaimer": "依据《普通高等学校招生体检工作指导意见》与高校常见招生章程整理，最终以目标高校当年正式招生章程为准。",
+  "items": [
+    {
+      "category": "color",
+      "condition": "1. 轻度色觉异常（俗称色弱）",
+      "restriction_level": "不予录取（常见）",
+      "restricted_majors": "化学类、化工与制药类、药学类、生物科学类、生物医学工程、地质学类、大气科学类、海洋科学、医学类（临床医学、口腔医学、麻醉学、医学影像学、护理学、中医学等）、农学、园艺、林学、动物医学、食品科学与工程、高分子材料与工程、环境工程、心理学、应用心理学、学前教育、体育教育等",
+      "planner_verification_tip": "最容易踩雷的一项；很多理工科大类（如“化生环材”大类）打包招录，只要类内含化学或生物专业，部分高校整类不录色弱"
+    },
+    {
+      "category": "color",
+      "condition": "2. 色觉异常 II 度（俗称色盲）",
+      "restriction_level": "不予录取（常见）",
+      "restricted_majors": "除包含「轻度色觉异常（色弱）」全部受限专业外，还包括：美术学、绘画、艺术设计、摄影、动画、博物馆学、应用物理学、天文学、地理科学、应用气象学、材料物理、矿物加工工程、资源勘探工程、冶金工程、无机非金属材料工程、交通运输、油气储运工程等",
+      "planner_verification_tip": "工科传统能源、地矿、交通、物理及艺术设计类均高度敏感；报读大类专业务必查清分流方向"
+    },
+    {
+      "category": "color",
+      "condition": "3. 不能准确识别红、黄、绿、蓝、紫各种颜色中任何一种颜色的导线、按键、信号灯、几何图形",
+      "restriction_level": "不予录取（常见）",
+      "restricted_majors": "除同色弱、色盲受限专业外，还限制：经济学类、管理科学与工程类、工商管理类、公共管理类、农业经济管理类、图书档案学类各专业；以及计算机科学与技术（部分高校注明不能准确识别显示器颜色者不录）",
+      "planner_verification_tip": "部分高校在章程中会放宽经管类限制，但也有部分重点高校严格执行，必须核对目标高校当年章程条款"
+    },
+    {
+      "category": "vision",
+      "condition": "4. 裸眼视力任何一眼低于 5.0",
+      "restriction_level": "不予录取",
+      "restricted_majors": "飞行技术、航海技术、消防工程、刑事科学技术、侦查、军事类指挥及部分特种警务专业",
+      "planner_verification_tip": "此类专业多在提前批招生，且大多明确要求裸眼视力（部分警校、军校对激光近视手术时间有提前半年以上要求）"
+    },
+    {
+      "category": "vision",
+      "condition": "5. 裸眼视力任何一眼低于 4.8",
+      "restriction_level": "不予录取",
+      "restricted_majors": "轮机工程、运动训练、民族传统体育、烹饪与营养教育等",
+      "planner_verification_tip": "提前批与体育类、航海类院校尤为严格，体检表裸眼视力 4.7 即可能被直接退档"
+    },
+    {
+      "category": "vision",
+      "condition": "6. 屈光不正（近视眼或远视眼），任何一眼矫正到 4.8 镜片度数大于 400 度",
+      "restriction_level": "不宜就读",
+      "restricted_majors": "海洋技术、海洋科学、测控技术与仪器、核工程与核技术、生物医学工程、服装设计与工程、飞行器制造工程",
+      "planner_verification_tip": "“不宜就读”一般不强制退档，但部分高校在招生章程中会把“不宜”升级为“不予录取”，需逐校核对"
+    },
+    {
+      "category": "vision",
+      "condition": "7. 任何一眼矫正到 4.8 镜片度数大于 800 度",
+      "restriction_level": "不宜就读",
+      "restricted_majors": "地矿类、水利类、土建类、动物生产类、水产类、材料类、能源动力类、化工与制药类、武器类、农业工程类、林业工程类、植物生产类、森林资源类、环境生态类、医学类、心理学类、环境与安全类、电子信息科学类、材料科学类、地质学类、大气科学类、地理科学、测绘工程、交通工程、交通运输、油气储运工程、船舶与海洋工程、生物工程、草业科学、自动化、计算机科学与技术",
+      "planner_verification_tip": "高度近视考生（>800 度）务必提前核对目标院校章程是否写明“严格执行指导意见第三部分”，避免误投被退"
+    },
+    {
+      "category": "vision",
+      "condition": "8. 一眼失明另一眼矫正到 4.8 镜片度数大于 400 度",
+      "restriction_level": "不宜就读",
+      "restricted_majors": "工学、农学、医学、法学各专业及应用物理学、应用化学、生物技术、地质学、生态学、环境科学、海洋科学、海洋技术、生物科学、应用心理学等专业",
+      "planner_verification_tip": "优先重点筛选文学、历史、哲学、经济学、管理学、教育学等限制较少的学科方向"
+    },
+    {
+      "category": "body",
+      "condition": "9. 公安、司法、军事、消防等提前批身高与 BMI 要求",
+      "restriction_level": "硬性门槛",
+      "restricted_majors": "公安学类、公安技术类、司法警官类、军队院校、中国消防救援学院、北京电子科技学院等",
+      "planner_verification_tip": "一般男生身高 ≥ 170cm（部分省份/军校 ≥ 162cm）、女生 ≥ 160cm，且对 BMI 体重指数、纹身、疤痕有严格政审与体检复检标准"
+    },
+    {
+      "category": "body",
+      "condition": "10. 航海、空乘、播音主持、舞蹈表演身高体型要求",
+      "restriction_level": "硬性门槛",
+      "restricted_majors": "航海技术、轮机工程、空中乘务、民航空中安全保卫、航空服务艺术与管理、舞蹈表演、表演类等",
+      "planner_verification_tip": "航海类通常要求身高 ≥ 165cm 且无晕船史、无色盲色弱；空乘类通常有男女身高区间与形象初试要求"
+    },
+    {
+      "category": "other",
+      "condition": "11. 嗅觉迟钝或嗅觉丧失",
+      "restriction_level": "不宜就读",
+      "restricted_majors": "口腔医学、食品科学与工程、食品质量与安全、化学类、化工与制药类、农学、酿酒工程、葡萄与葡萄酒工程、香料香精技术与工程",
+      "planner_verification_tip": "医学与食品化工类重点关注，部分医学院校在章程中对嗅觉异常明确不予录取"
+    },
+    {
+      "category": "other",
+      "condition": "12. 两耳听力均在 3 米以内，或一耳听力在 5 米另一耳全聋",
+      "restriction_level": "不宜就读",
+      "restricted_majors": "法学各专业、外国语言文学各专业、外交学、新闻学、侦查学、学前教育、音乐学、录音艺术、土木工程、交通运输、动物科学、动物医学、临床医学、口腔医学等",
+      "planner_verification_tip": "外语、师范、新闻播音、法学及医学临床方向须重点核对目标高校章程原文"
+    },
+    {
+      "category": "other",
+      "condition": "13. 口吃、言语障碍或斜视、面部明显缺陷",
+      "restriction_level": "部分专业受限",
+      "restricted_majors": "师范类各专业、播音与主持艺术、外国语言文学类、法学、公安学、空乘及部分对外汉语/国际关系专业",
+      "planner_verification_tip": "报考公费师范生、优师计划及提前批外语/外交类院校时，面试与体检环节会重点核查"
+    },
+    {
+      "category": "other",
+      "condition": "14. 乙肝表面抗原携带者（肝功能正常 vs 异常）",
+      "restriction_level": "按专业区分",
+      "restricted_majors": "已取消入学乙肝项目常规检测，但学前教育、航海技术、飞行技术、烹饪与营养教育、食品卫生与营养学等涉及公共安全或食品卫生的少数专业仍按国家行业标准执行；肝功能异常者受限范围更广",
+      "planner_verification_tip": "切勿听信过时传言，普通专业不影响录取，但涉及民航、航海、食品餐饮、幼教方向需对照最新行业标准与招生章程"
+    }
+  ]
+}
